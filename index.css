@@ -1,0 +1,8 @@
+body { font-family: sans-serif; background: #f6f7f2; color: #12151c;}
+
+.Interactiv-panel{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
