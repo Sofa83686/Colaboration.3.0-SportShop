@@ -98,3 +98,6 @@ const productinf = [
     price : []
 }
 ];
+function showProduct (){
+
+}
