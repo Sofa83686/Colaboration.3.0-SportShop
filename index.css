@@ -10,12 +10,7 @@ body {
     color: #222;
     line-height: 1.5;
 }
-.visible{
-display: flexbox;
-}
-.invisible{
-display: none;
-}
+
 a {
     text-decoration: none;
     color: inherit;
@@ -34,9 +29,12 @@ button {
 }
 
 header {
-    background: #141619;
-    color: #fff;
-    padding: 15px 20px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 14px 40px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
 }
 
 .Interactiv-panel {
@@ -54,20 +52,10 @@ header {
     font-size: 24px;
 }
 
-.m-btn,
-.k-btn,
-.c-btn {
-    background: #23272d;
-    color: #fff;
-    font-weight: bold;
+ h2 {
+    color: #ff5500;
+    font-size: 24px;
 }
-
-.m-btn:hover,
-.k-btn:hover,
-.c-btn:hover {
-    background: #ff5500;
-}
-
 .Interactiv-panel span {
     background: #ff5500;
     color: #fff;
@@ -83,45 +71,6 @@ main {
     display: flex;
     flex-direction: column;
     gap: 40px;
-}
-
-.start-section {
-    background: #1e2227;
-    color: #fff;
-    padding: 30px;
-    border-radius: 10px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
-}
-
-.start-section-text {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    max-width: 550px;
-}
-
-.start-section-text a {
-    background: #ff5500;
-    color: #fff;
-    font-weight: bold;
-    padding: 10px 18px;
-    border-radius: 6px;
-    width: fit-content;
-}
-
-.start-section-text a:hover {
-    background: #e04800;
-}
-
-.start-section img {
-    width: 320px;
-    height: 220px;
-    object-fit: cover;
-    background: #333;
-    border-radius: 8px;
 }
 
 .popular-products,
